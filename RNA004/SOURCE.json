@@ -1,0 +1,32 @@
+{
+  "created": "2026-12-01",
+  "github_repository": "https://github.com/zhangjun640/MultiNano",
+  "github_commit": "10d8441b8dab2c4ed46b0312d63bb9451e2f0eab",
+  "original_disk_project": "Historical MultiNano RNA004 production archive (004)",
+  "source_files": [
+    {
+      "path": "004/scripts/rna004_schema.py",
+      "sha256": "2015998b07a05d148661bfd5277b0e36122fafffbd92ea1449490bfccbb68862"
+    },
+    {
+      "path": "upstream/MultiNano/scripts/extract_rna004_f5c.py",
+      "sha256": "4091fe12dfe53bdd1954f0532d5f81720f7681c6e206db8e1ed458c20ed3d236"
+    },
+    {
+      "path": "upstream/MultiNano/models/rna004.nucleotide.5mer.model",
+      "sha256": "64e2e74148dbc48d4101fab3b764f115c0fa623c1767bd12b494fb78b2afa868"
+    }
+  ],
+  "changes": [
+    "Preserved Alignment.map_reference and original feature serialization calculations.",
+    "Removed machine-specific paths and dataset-specific orchestration.",
+    "Added single/multi FAST5 lookup, generic command arguments, and TSV/SQLite targets.",
+    "Added optional unlabelled 16-column extraction; truth-labelled rows remain 17 columns.",
+    "Streamed global site aggregation with strand key, read-ID deduplication, and cap 100.",
+    "Missing site labels use explicit -1 placeholder rather than automatic positive label."
+  ],
+  "data_downloaded": false,
+  "production_extraction_rerun": false,
+  "pore_model_reference": "https://github.com/hasindu2008/f5c/blob/v1.3/test/rna004-models/rna004.nucleotide.5mer.model",
+  "publication_layout": "RNA004/; original feature calculations retained; English/Chinese guides and parallel RNA002 documentation added"
+}

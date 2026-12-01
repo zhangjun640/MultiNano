@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "date": "2026-12-01",
+  "checks": [
+    "All 17 serialized columns exactly match original schema on short/equal/long events",
+    "Single-read FAST5, multi-read FAST5, TSV targets, and original SQLite targets agree exactly",
+    "Mapped genomic position 0 and negative genomic strand preserved",
+    "Unlabelled DRACH extraction and explicit synthetic-control labels",
+    "CIGAR mismatch/insertion/deletion/soft-clip mapping unchanged",
+    "Incomplete/duplicate event windows and antisense alignments rejected",
+    "Unexpected RNA direction and zero-MAD signals rejected",
+    "Original and current GitHub read parsers agree on shape (73,5) and all values",
+    "Global read-ID deduplication, cap=100, all-site retention, and c20 derived correctly",
+    "Original and current GitHub site parsers accept all blobs; default shape (20,73,5)",
+    "Retained read identities match canonical BLAKE2b ranks; unlimited mode keeps all",
+    "Unknown labels remain -1; empty input creates valid empty outputs",
+    "Unsorted inputs and conflicting labels fail without publishing partial output",
+    "All Python sources parse; both CLI help entries execute"
+  ],
+  "python": "3.9.19 | packaged by conda-forge | (main, Mar 20 2024, 12:38:46) [MSC v.1929 64 bit (AMD64)]",
+  "numpy": "1.26.4",
+  "h5py": "3.11.0",
+  "original_schema_equal_columns": 17,
+  "fixture_only": true,
+  "f5c_executed": false,
+  "dorado_executed": false,
+  "pod5_conversion_executed": false,
+  "production_data_reread": false,
+  "training_executed": false,
+  "environment_created": false,
+  "bash_syntax_check": "passed with WSL Ubuntu bash -n"
+}
